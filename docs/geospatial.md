@@ -58,7 +58,7 @@ Auto Ontology joins tables only on equal keys. It has no spatial join. geo-ontol
 | `GasWellInGasDiscovery__Discoveries` | 1181 | A gas well is within a gas or gas/condensate discovery. |
 | `ConcurrentDrilling__Wells` | 221 | A dated well is within 2 km of another dated well and was drilled during it. |
 
-Each rule also becomes an Ossie metric. Ossie's converter `converters/nvidia` makes it a custom analysis with the SQL unchanged.
+Each rule also becomes an Ossie metric. The `nvidia` converter of `apache/ossie-converters` (the commit Auto Ontology pins) makes it a custom analysis with the SQL unchanged.
 
 | Custom analysis | Rows | Spatial |
 |---|---:|---|
